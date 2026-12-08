@@ -1,83 +1,83 @@
 {
-  "generated_at": "2026-12-07 11:55",
+  "generated_at": "2026-12-08 16:19",
   "keywords": [
     "부동산",
     "증시"
   ],
   "articles": [
     {
-      "title": "조 단위로 벌었는데 먹고 살 걱정…은행 수익지표 6개월째 추락중",
-      "link": "https://www.mk.co.kr/news/economy/12227502",
-      "date": "2026-12-07 10:03",
-      "feed": "매일경제 경제",
-      "source": "매일경제",
-      "matched_keywords": [
-        "증시"
-      ],
-      "ai_summary": [
-        "- 은행들의 수익지표가 6개월째 추락하며 수익성에 경고등이 켜졌다.",
-        "- 예금금리 상승으로 조달비용은 늘어난 반면 대출금리 인상은 어려워진 상황이다.",
-        "- 증시 급등으로 인해 비이자수익에도 비상이 걸려 은행 수익 구조의 변화가 요구된다."
-      ]
-    },
-    {
-      "title": "\"강남3구·한강벨트 주춤\"… 11월 서울 아파트 상승거래 비중 50% 하회",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HWXNFRzVtZDE1X2ZFYXBXR05IZXJTRWVNTWp2OERqbUE2b3ZfdlFyZ3V6dlFmeGRJelNLbW1fazhZeFAxQjdUTGowN3dNSGRXRTVFUk9EV0JiU3R4OUtTRUttN2dhRTZfR1HSAW9BVV95cUxOM0EyeE1kRzdDLVlfTERxZkR4enZpWHBfYkl3b2toQVNEWHl5VlYtSTN2SENjZ3lINlZMT21xdzRwLXR1WHhuTmtKdVpWMC1raDdwRjU3dGFpYmhGNTQzU2xkN1NWemI0LTdEQzBWMGM?oc=5",
-      "date": "2026-12-07 09:53",
+      "title": "[속보] 민주당, 조희대 대법원장 탄핵안 9일 오전 발의…소추안 의총 보고 종료",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kbW1Ma0FHNEVYUmxnUWExWXdWMC1XV2twMUFnTXY0ZkdLV2tRX0k3Z2dKcEg0LVVzSk9CYnNmTENGNkpPUklJd0ZHRFNicmpob3E1VQ?oc=5",
+      "date": "2026-12-08 15:41",
       "feed": "구글 뉴스",
-      "source": "머니투데이",
+      "source": "JTBC",
       "matched_keywords": [
-        "부동산"
+        "증시"
       ],
       "ai_summary": [
-        "- 11월 서울 아파트 상승거래 비중이 50%를 밑돌았다.",
-        "- 강남3구와 한강벨트 등 주요 지역의 주택 거래가 주춤한 모습을 보였다.",
+        "- 민주당은 조희대 대법원장 탄핵안을 9일 오전에 발의할 예정이다.",
+        "- 관련 소추안에 대한 의원총회 보고가 종료되었다.",
         "- 자세한 내용은 원문 확인 필요"
       ]
     },
     {
-      "title": "군인·선생님 돈도 주식에 물렸다…공제회 돈줄 막히자 사모펀드 ‘비상’",
-      "link": "https://www.mk.co.kr/news/stock/12227358",
-      "date": "2026-12-07 05:58",
+      "title": "“코스피 연말까지 4.2% 더 오른다”…한양증권 이벤트 참여자들의 전망",
+      "link": "https://www.mk.co.kr/news/stock/12228758",
+      "date": "2026-12-08 12:43",
       "feed": "매일경제 증권",
       "source": "매일경제",
       "matched_keywords": [
         "증시"
       ],
       "ai_summary": [
-        "- 군인과 선생님 등의 공제회 자금이 상반기 증시에 유입되었으나 7월 이후 국내 증시가 하락했다.",
-        "- 기관과 연기금의 사모펀드 출자액이 대폭 줄어들면서 인수합병과 구조조정이 위축될 전망이다.",
+        "- 한양증권의 이벤트 참여자들은 연말까지 코스피가 더 오를 것으로 전망했다.",
+        "- 국내 증시가 급등락을 반복하는 중에도 투자자들의 상승 기대감은 여전한 것으로 나타났다.",
         "- 자세한 내용은 원문 확인 필요"
       ]
     },
     {
-      "title": "공제회 돈줄 반토막…사모펀드 '자금 한파'",
-      "link": "https://www.mk.co.kr/news/stock/12227253",
-      "date": "2026-12-06 17:28",
-      "feed": "매일경제 증권",
-      "source": "매일경제",
-      "matched_keywords": [
-        "증시"
-      ],
-      "ai_summary": [
-        "- 국내 사모투자펀드로 유입되던 공제회 자금이 증시 급락 이후에도 돌아오지 않고 있다.",
-        "- 회원 자금이 주식시장에 묶이면서 공제회의 신규 출자 여력이 회복되지 못하고 있다.",
-        "- 자세한 내용은 원문 확인 필요"
-      ]
-    },
-    {
-      "title": "한국 부자, 1년새 7만명 늘었다...‘금융자산 10억’ 국민 100명 중 1명",
-      "link": "https://www.mk.co.kr/news/economy/12227051",
-      "date": "2026-12-06 11:58",
+      "title": "“미국 주식 올랐는데 환율이 깎아먹네요”…서학개미 수익률 셈법 ‘복잡’",
+      "link": "https://www.mk.co.kr/news/economy/12228690",
+      "date": "2026-12-08 11:28",
       "feed": "매일경제 경제",
       "source": "매일경제",
       "matched_keywords": [
-        "부동산"
+        "증시"
       ],
       "ai_summary": [
-        "- 한국에서 금융자산 10억원 이상을 보유한 부자가 1년 새 7만 명 늘었다.",
-        "- 부자가 증가한 것은 지난해 코스피 지수가 급등한 영향을 받았다.",
-        "- 유망 투자처로는 부동산을 제치고 주식이 꼽혔다."
+        "- 미국 증시가 올랐음에도 환율이 하락하면서 서학개미들의 수익률 셈법이 복잡해지고 있다.",
+        "- 환율이 저점을 기록하면서 기존 투자자는 환차손 부담을 겪고 신규 투자자는 환전 기회로 삼고 있다.",
+        "- 자세한 내용은 원문 확인 필요"
+      ]
+    },
+    {
+      "title": "'뉴욕증시 반도체 급락' 영향에 코스피 2% 하락 출발",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJdUtqSVBCUVc4X3FZR3hKWVJDekJlVkxnc1NkM2N0dWVUNzJwSl9yM3I3Qkt3Zy1ZM2Z0SGVlLVp5UUVyQngwb0tacExISmhwMkdtbHdURXRuTjB4eURacXFFaGFpX0xFazIwRTdObS13YldX0gF0QVVfeXFMTWd5OWdOcUk2LURlTGQ5a2dTSFZwdlgwNmV3RlVzODhSVjItYkJvOFd1cGw1Sk5jMjhYeEVzaHlJRlJqS1NhYmNHQUxFY3NBVW5MdXY2aEpyaXk3bVN1R25mMDktUUsxVHNEWkRINHd3ZGFEZ20?oc=5",
+      "date": "2026-12-08 09:40",
+      "feed": "구글 뉴스",
+      "source": "MBC 뉴스",
+      "matched_keywords": [
+        "증시"
+      ],
+      "ai_summary": [
+        "- 뉴욕증시 반도체 급락 영향으로 코스피가 하락 출발했다.",
+        "- 이후 코스피는 장 초반 급락을 딛고 상승 전환하며 회복하는 모습을 보였다.",
+        "- 자세한 내용은 원문 확인 필요"
+      ]
+    },
+    {
+      "title": "‘운명의 수요일’ 엔비디아에 FOMC... 브로드컴까지",
+      "link": "https://www.mk.co.kr/news/business/12228491",
+      "date": "2026-12-08 08:56",
+      "feed": "매일경제 증권",
+      "source": "매일경제",
+      "matched_keywords": [
+        "증시"
+      ],
+      "ai_summary": [
+        "- 이번 주 수요일인 9일에 증시에 영향을 미칠 주요 변수들이 한곳에 몰려있다.",
+        "- 이날 FOMC가 열리고 브로드컴의 실적이 발표될 예정이다.",
+        "- 엔비디아의 분기보고서 발표도 예정되어 있다."
       ]
     }
   ],
