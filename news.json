@@ -1,83 +1,84 @@
 {
-  "generated_at": "2026-12-23 10:50",
+  "generated_at": "2026-12-24 11:00",
   "keywords": [
     "부동산",
     "증시"
   ],
   "articles": [
     {
-      "title": "미국의 반도체 수출규제에 일본 장비업계 촉각…실적 악화 우려",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TWmQtaGtrejViYW4zRzRtQWYyVDdHcENzcGo5QjY1alNEYV9NdURhZVQydkJzOFNEX2RDaE42RjNNVHRoejh5aVZnQ1pwTHpyNk9Ed2xsS1p2YWs?oc=5",
-      "date": "2026-12-23 10:13",
+      "title": "트럼프 “이란 공격 서두르지 않아”…아이젠코트엔 “네타냐후와 쌍둥이”",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQXYzOVZiN2RyWG1oc0R6cjlHSFdoMFgxX3p3OUNxc2pQbnZUTWk0eERtUng4cEczaU1yVWdWcnluUWRSSXRTcG1TWWtST29RWmoyaS1EWWswQXoyUm43T3hOLWZ2QXczMnFUbldwNkwwcFZ0MzRyb1dyUzUtYkF0VmFB?oc=5",
+      "date": "2026-12-24 08:55",
       "feed": "구글 뉴스",
-      "source": "KBS 뉴스",
+      "source": "한겨레",
       "matched_keywords": [
         "증시"
       ],
       "ai_summary": [
-        "- 미국의 반도체 수출규제로 인해 일본 장비업계가 실적 악화 우려에 촉각을 곤두세우고 있다.",
-        "- 미국의 반도체 수출통제법과 칩 통제법 통과로 인해 중국의 보복 우려가 제기되며 관련주들이 영향을 받고 있다.",
+        "- 트럼프가 이란 공격을 서두르지 않으며 당장은 계획이 없다고 밝혔다.",
+        "- 트럼프는 아이젠코트를 네타냐후와 쌍둥이라고 언급했다.",
         "- 자세한 내용은 원문 확인 필요"
       ]
     },
     {
-      "title": "코스피, 美 반도체주 급락에도 2.6% 급등…5,300선 회복",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kb3RFX0VEX2lLZEkzaXI5LS1MTjQxUkNGaTkxR3pKNnpzaUxrQW51U1Jtbi1WaFRMZUpCSzBBMTYyRXQzSVVORDhRWW1rUzVDVGxtcEFYeUtLZUJmQVVYVmV5UW1DVnJmNlM4MmNfeF8?oc=5",
-      "date": "2026-12-23 09:45",
-      "feed": "구글 뉴스",
-      "source": "연합인포맥스",
+      "title": "“이 와중에 설마 아파트값 더 뛰겠어?”…집값상승 기대 9개월 만에 최대폭 하락",
+      "link": "https://www.mk.co.kr/news/economy/12241894",
+      "date": "2026-12-24 07:31",
+      "feed": "매일경제 경제",
+      "source": "매일경제",
+      "matched_keywords": [
+        "부동산",
+        "증시"
+      ],
+      "ai_summary": [
+        "- 국내외 증시 조정과 반도체 업황 불확실성이 겹치면서 소비자심리가 석 달 연속 하락했다.",
+        "- 정부의 부동산 대책과 대출금리 상승으로 인해 집값 상승 기대가 9개월 만에 최대폭으로 하락했다.",
+        "- 자세한 내용은 원문 확인 필요"
+      ]
+    },
+    {
+      "title": "“주식창 열었다가 조용히 배달앱 닫았습니다”…석 달째 꺾이는 소비심리",
+      "link": "https://www.mk.co.kr/news/economy/12241839",
+      "date": "2026-12-24 06:28",
+      "feed": "매일경제 경제",
+      "source": "매일경제",
       "matched_keywords": [
         "증시"
       ],
       "ai_summary": [
-        "- 미국 반도체주 급락에도 코스피는 저가 매수와 외국인 순매수 전환에 힘입어 2.6% 급등하며 5,300선을 회복했다.",
-        "- 코스닥은 장 초반 1%대 상승하며 5,200선에서 출발했다.",
-        "- 미국 수출 통제 속에서도 삼성전자가 3% 상승하는 등 국내 증시가 강세를 보였다."
+        "- 증시 조정과 반도체 업황 불확실성의 영향으로 소비자심리가 석 달 연속 하락했다.",
+        "- 이번 소비자심리는 8개월 만에 가장 낮은 수준을 기록했다.",
+        "- 자세한 내용은 원문 확인 필요"
       ]
     },
     {
-      "title": "美증시 하락에도 코스피, 5200선 회복…외국인·기관 동반 매수",
-      "link": "https://www.mk.co.kr/news/stock/12241005",
-      "date": "2026-12-23 09:35",
+      "title": "미래대응기금 투입에 반도체 악재도 버텨내",
+      "link": "https://www.mk.co.kr/news/stock/12241539",
+      "date": "2026-12-23 17:55",
       "feed": "매일경제 증권",
       "source": "매일경제",
       "matched_keywords": [
         "증시"
       ],
       "ai_summary": [
-        "- 미국 증시의 하락에도 불구하고 코스피가 상승 출발하며 5200선을 회복했다.",
-        "- 유가증권시장에서 외국인과 기관이 동반 매수에 나섰다.",
-        "- 삼성전자와 SK하이닉스도 나란히 2% 넘게 상승했다."
+        "- 코스피가 미래대응기금의 증시 투입과 여러 악재를 딛고 상승 반전했다.",
+        "- 정부는 이날부터 미래대응기금 여유자금을 연기금 투자풀에 위탁 운용하기 시작했다.",
+        "- 자세한 내용은 원문 확인 필요"
       ]
     },
     {
-      "title": "“산타는 오지 않았다?”…올해 증시 고점에 물린 개미들 한숨",
-      "link": "https://www.mk.co.kr/news/stock/12240919",
-      "date": "2026-12-23 08:11",
+      "title": "또 치고받는 美·中 … 희토류株 치솟아",
+      "link": "https://www.mk.co.kr/news/stock/12241537",
+      "date": "2026-12-23 17:55",
       "feed": "매일경제 증권",
       "source": "매일경제",
       "matched_keywords": [
         "증시"
       ],
       "ai_summary": [
-        "- 올해 증시 고점에서 매수한 개인투자자들의 한숨이 깊어지고 있다.",
-        "- 외국인은 여러 거래일 연속 대규모 순매도를 기록하며 매도세를 이어가고 있다.",
-        "- 미국의 반도체 수출 규제와 고금리 부담이 여전히 지속되고 있다."
-      ]
-    },
-    {
-      "title": "“이번엔 바닥이겠지, 돈 좀 빌릴게요”…연말 반등에 베팅한 빚투 개미들",
-      "link": "https://www.mk.co.kr/news/stock/12240431",
-      "date": "2026-12-22 16:15",
-      "feed": "매일경제 증권",
-      "source": "매일경제",
-      "matched_keywords": [
-        "증시"
-      ],
-      "ai_summary": [
-        "- 국내 증시 변동성이 확대된 가운데 연말 반등을 노린 빚투 규모가 커졌다.",
-        "- 급락장 속에서 신용융자 잔액이 증가하고 이달 들어 12거래일 연속 빚투 규모가 확대됐다.",
-        "- 선호 업종이 IT서비스에서 금융주로 변화하는 모습을 보였다."
+        "- 미국 의회가 중국을 겨냥한 첨단 반도체 수출규제 강화 법안을 통과시켰다.",
+        "- 이로 인해 중국의 보복 카드로 희토류 수출 제한 가능성이 제기되면서 한미 증시에서 희토류 관련주가 일제히 급등했다.",
+        "- 자세한 내용은 원문 확인 필요"
       ]
     }
   ],
