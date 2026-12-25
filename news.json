@@ -1,22 +1,67 @@
 {
-  "generated_at": "2026-12-24 11:00",
+  "generated_at": "2026-12-25 10:57",
   "keywords": [
     "부동산",
     "증시"
   ],
   "articles": [
     {
-      "title": "트럼프 “이란 공격 서두르지 않아”…아이젠코트엔 “네타냐후와 쌍둥이”",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQXYzOVZiN2RyWG1oc0R6cjlHSFdoMFgxX3p3OUNxc2pQbnZUTWk0eERtUng4cEczaU1yVWdWcnluUWRSSXRTcG1TWWtST29RWmoyaS1EWWswQXoyUm43T3hOLWZ2QXczMnFUbldwNkwwcFZ0MzRyb1dyUzUtYkF0VmFB?oc=5",
-      "date": "2026-12-24 08:55",
+      "title": "[뉴욕마켓워치] 산타랠리 첫날 美中 충돌 불안감…주식↑달러↓채권 혼조",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XUjFFZ3RuRTBYemE4M2ExelMweEdiX181eHFzbTdnN1dzelVkRW1BdnJ1ODBqUDFjX2xyMmJlaWYzczY4M0l1WnFzY1Q0ZzlSMEUxRlJGdGl6MWdoU2tvLWF0Mk53b1ZqZ3hZVUZEbEg?oc=5",
+      "date": "2026-12-25 08:25",
+      "feed": "구글 뉴스",
+      "source": "연합인포맥스",
+      "matched_keywords": [
+        "증시"
+      ],
+      "ai_summary": [
+        "- 뉴욕증시는 산타랠리 첫날 미중 충돌 불안감 속에서도 일제히 상승 마감했다.",
+        "- 엔비디아의 대형 수주 등으로 뉴욕 증시 3대 지수가 반등했다.",
+        "- 반도체주는 나홀로 약세를 보이거나 상승폭을 반납했다."
+      ]
+    },
+    {
+      "title": "트럼프, 중국 보복 경고에도…‘대중 AI 칩 통제법’ 서명 방침",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkxVUGhROWVvT1VkSXNTeVJNWFRadndaOXN3enZidDFjLW1FZFVvNTB5SEtyQ09DWGhNN3dLTUptdnQ1Zm85SDJNSE9hVVhNU1RhdjlzV0NVM1h5VFF0UmhyR2NoTk1fYzg2YU1xVnQ1R3E1QnVDZS10cmpHQXFzMUFR?oc=5",
+      "date": "2026-12-25 06:26",
       "feed": "구글 뉴스",
       "source": "한겨레",
       "matched_keywords": [
         "증시"
       ],
       "ai_summary": [
-        "- 트럼프가 이란 공격을 서두르지 않으며 당장은 계획이 없다고 밝혔다.",
-        "- 트럼프는 아이젠코트를 네타냐후와 쌍둥이라고 언급했다.",
+        "- 트럼프 미국 대통령이 중국의 보복 경고에도 불구하고 대중 AI 칩 통제법에 서명할 방침이라고 밝혔다.",
+        "- 주미 중국대사관은 이러한 방침에 대해 단호하게 대응하겠다는 입장을 밝혔다.",
+        "- 세부 사항은 대통령 재량에 따를 것으로 알려졌다."
+      ]
+    },
+    {
+      "title": "자산 불평등 요인 94%가 '부동산'… 주식 불려도 못 따라잡아",
+      "link": "https://www.mk.co.kr/news/economy/12242531",
+      "date": "2026-12-24 17:42",
+      "feed": "매일경제 경제",
+      "source": "매일경제",
+      "matched_keywords": [
+        "부동산"
+      ],
+      "ai_summary": [
+        "- 지난해 우리나라의 자산 불평등이 커진 과정에서 부동산 자산이 미친 영향의 정도가 94%를 넘은 것으로 조사됐다.",
+        "- 이는 보유 부동산 가치에 따라 자산 불평등이 심해진 영향이 역대 가장 컸다는 것을 의미한다.",
+        "- 자세한 내용은 원문 확인 필요"
+      ]
+    },
+    {
+      "title": "“난 서울 집수저, 넌 전세수저”…한국 빈부격차 94%, 부동산이 갈랐다",
+      "link": "https://www.mk.co.kr/news/economy/12242069",
+      "date": "2026-12-24 12:00",
+      "feed": "매일경제 경제",
+      "source": "매일경제",
+      "matched_keywords": [
+        "부동산"
+      ],
+      "ai_summary": [
+        "- 한국 가계의 빈부격차에서 부동산이 차지하는 기여도가 크게 상승했다.",
+        "- 소득 상하위 계층 간 부동산 격차로 인해 부모의 재산이 자녀 세대로 대물림되고 있다.",
         "- 자세한 내용은 원문 확인 필요"
       ]
     },
@@ -32,53 +77,7 @@
       ],
       "ai_summary": [
         "- 국내외 증시 조정과 반도체 업황 불확실성이 겹치면서 소비자심리가 석 달 연속 하락했다.",
-        "- 정부의 부동산 대책과 대출금리 상승으로 인해 집값 상승 기대가 9개월 만에 최대폭으로 하락했다.",
-        "- 자세한 내용은 원문 확인 필요"
-      ]
-    },
-    {
-      "title": "“주식창 열었다가 조용히 배달앱 닫았습니다”…석 달째 꺾이는 소비심리",
-      "link": "https://www.mk.co.kr/news/economy/12241839",
-      "date": "2026-12-24 06:28",
-      "feed": "매일경제 경제",
-      "source": "매일경제",
-      "matched_keywords": [
-        "증시"
-      ],
-      "ai_summary": [
-        "- 증시 조정과 반도체 업황 불확실성의 영향으로 소비자심리가 석 달 연속 하락했다.",
-        "- 이번 소비자심리는 8개월 만에 가장 낮은 수준을 기록했다.",
-        "- 자세한 내용은 원문 확인 필요"
-      ]
-    },
-    {
-      "title": "미래대응기금 투입에 반도체 악재도 버텨내",
-      "link": "https://www.mk.co.kr/news/stock/12241539",
-      "date": "2026-12-23 17:55",
-      "feed": "매일경제 증권",
-      "source": "매일경제",
-      "matched_keywords": [
-        "증시"
-      ],
-      "ai_summary": [
-        "- 코스피가 미래대응기금의 증시 투입과 여러 악재를 딛고 상승 반전했다.",
-        "- 정부는 이날부터 미래대응기금 여유자금을 연기금 투자풀에 위탁 운용하기 시작했다.",
-        "- 자세한 내용은 원문 확인 필요"
-      ]
-    },
-    {
-      "title": "또 치고받는 美·中 … 희토류株 치솟아",
-      "link": "https://www.mk.co.kr/news/stock/12241537",
-      "date": "2026-12-23 17:55",
-      "feed": "매일경제 증권",
-      "source": "매일경제",
-      "matched_keywords": [
-        "증시"
-      ],
-      "ai_summary": [
-        "- 미국 의회가 중국을 겨냥한 첨단 반도체 수출규제 강화 법안을 통과시켰다.",
-        "- 이로 인해 중국의 보복 카드로 희토류 수출 제한 가능성이 제기되면서 한미 증시에서 희토류 관련주가 일제히 급등했다.",
-        "- 자세한 내용은 원문 확인 필요"
+        "- 정부의 부동산 대책과 대출금리 상승으로 인해 집값 상승에 대한 기대가 9개월 만에 가장 큰 폭으로 꺾였다."
       ]
     }
   ],
